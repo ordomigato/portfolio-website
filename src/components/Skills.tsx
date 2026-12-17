@@ -60,7 +60,7 @@ function Skills({ onPickTech }: { onPickTech: PickTech }) {
             </div>
             <div className={styles.sub}>
               <p className={styles.st}>API &amp; contracts</p>
-              <Chips items={['REST', 'GraphQL', 'GraphQL Codegen', 'WebSockets', 'SSE', 'JWT', 'Zod']} onPick={onPickTech} />
+              <Chips items={['REST', 'GraphQL', 'GraphQL Codegen', 'WebSockets', 'SSE', 'JWT', 'bcrypt', 'Zod', 'Axios']} onPick={onPickTech} />
             </div>
             <div className={styles.sub}>
               <p className={styles.st}>AWS</p>
@@ -77,11 +77,11 @@ function Skills({ onPickTech }: { onPickTech: PickTech }) {
             <p className={styles.overview}>State, data fetching, UI, accessibility.</p>
             <div className={styles.sub}>
               <p className={styles.st}>Languages</p>
-              <Chips items={['TypeScript', 'JavaScript', 'HTML', 'CSS']} onPick={onPickTech} />
+              <Chips items={['TypeScript', 'JavaScript', 'HTML', 'CSS', 'GLSL']} onPick={onPickTech} />
             </div>
             <div className={styles.sub}>
               <p className={styles.st}>Frameworks &amp; libraries</p>
-              <Chips items={['React', 'Next.js', 'Gatsby', 'Vue', 'Nuxt', 'Svelte', 'Lit', 'Tauri', 'TanStack Table', 'Three.js']} onPick={onPickTech} />
+              <Chips items={['React', 'Next.js', 'Gatsby', 'Vue', 'Nuxt', 'Svelte', 'Lit', 'Tauri', 'TanStack Table', 'Three.js', 'React Three Fiber', 'Rapier']} onPick={onPickTech} />
             </div>
             <div className={styles.sub}>
               <p className={styles.st}>State</p>
@@ -105,12 +105,12 @@ function Skills({ onPickTech }: { onPickTech: PickTech }) {
               <Chips items={['Jest', 'Vitest', 'Playwright', 'Selenium', 'Mocha']} onPick={onPickTech} />
             </div>
             <div className={styles.sub}>
-              <p className={styles.st}>Source &amp; process</p>
-              <Chips items={['Git', 'GitHub Actions', 'Jira', 'Confluence', 'Asana']} onPick={onPickTech} />
+              <p className={styles.st}>Source, build &amp; process</p>
+              <Chips items={['Git', 'GitHub Actions', 'Vite', 'Jira', 'Confluence', 'Asana']} onPick={onPickTech} />
             </div>
             <div className={styles.sub}>
               <p className={styles.st}>CMS</p>
-              <Chips items={['WordPress', 'Contentful', 'Strapi']} onPick={onPickTech} />
+              <Chips items={['WordPress', 'Elementor Pro', 'Contentful', 'Strapi']} onPick={onPickTech} />
             </div>
             <div className={styles.sub}>
               <p className={styles.st}>Design</p>

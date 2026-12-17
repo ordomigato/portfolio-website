@@ -42,6 +42,10 @@ const timeline: { year: string; entries: Entry[] }[] = [
     year: '2026',
     entries: [
       {
+        role: 'PLASTR',
+        detail: 'Launched a free practice tool for artists: random still lifes of simple shapes under a light you control, to study light, shadow and form.',
+      },
+      {
         role: 'Card Maker Studio',
         detail: 'Currently developing a specialized desktop app for designing and printing board game assets (cards, tokens, boards, etc.).',
       },
